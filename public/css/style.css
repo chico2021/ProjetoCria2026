@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator {
+    width: 320px;
+    background-color: #1e1e24;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0px 8px 24px rgba(0,0,0,0.5);
+}
+
+.display {
+    background-color: #0d0d11;
+    color: #ffffff;
+    font-size: 2.5rem;
+    text-align: right;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    word-wrap: break-word;
+    height: 80px;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    padding: 18px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #2b2b36;
+    color: #fff;
+    cursor: pointer;
+    user-select: none;
+}
+
+.btn:active {
+    background-color: #3f3f50;
+}
+
+.btn-action { background-color: #3d3d4e; color: #ff9f0a; }
+.btn-equals { background-color: #ff9f0a; color: white; }
+.btn-zero { grid-column: span 1; }
+.btn-ble { background-color: #007aff; }
+
+.hidden { display: none !important; }
+
+/* Modal */
+.modal {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #2b2b36;
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    width: 280px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #555;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: space-between;
+}

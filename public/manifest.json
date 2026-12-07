@@ -1,0 +1,15 @@
+{
+  "short_name": "Calculadora",
+  "name": "Calculadora Simples",
+  "icons": [
+    {
+      "src": "icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#1e1e24",
+  "theme_color": "#1e1e24",
+  "display": "standalone"
+}
